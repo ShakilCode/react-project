@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Smooth transition for hover effects */
+* {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Body background gradient */
+body {
+  @apply bg-gradient-to-r from-indigo-50 via-purple-50 to-pink-50;
+}
+
